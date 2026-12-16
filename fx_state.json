@@ -6,7 +6,7 @@
   "nav": 517.36,
   "oanda_nav": 99997.2399,
   "unrealized": 0,
-  "updated": 1797432319.503448
+  "updated": 1797432617.632183
  },
  "bot_username": "EVaultFX_bot",
  "chat_id": "7590441188",
@@ -7412,9 +7412,9 @@
    "CHF_JPY": 1997147,
    "EUR_AUD": 1997147,
    "EUR_CAD": 1997146,
-   "EUR_CHF": 1997146,
+   "EUR_CHF": 1997147,
    "EUR_GBP": 1997147,
-   "EUR_JPY": 1997146,
+   "EUR_JPY": 1997147,
    "EUR_NZD": 1997147,
    "EUR_USD": 1997146,
    "GBP_AUD": 1997147,
@@ -7423,13 +7423,13 @@
    "GBP_JPY": 1997146,
    "GBP_NZD": 1997146,
    "GBP_USD": 1997146,
-   "NZD_CAD": 1997146,
+   "NZD_CAD": 1997147,
    "NZD_CHF": 1997147,
    "NZD_JPY": 1997146,
-   "NZD_USD": 1997146,
+   "NZD_USD": 1997147,
    "USD_CAD": 1997147,
    "USD_CHF": 1997147,
-   "USD_JPY": 1997145
+   "USD_JPY": 1997147
   },
   "entries": [
    "CAD_JPY:2026-11-02T19:45:00",
@@ -7454,9 +7454,9 @@
    "CHF_JPY": "2026-12-16T14:00:00",
    "EUR_AUD": "2026-12-16T14:00:00",
    "EUR_CAD": "2026-12-16T13:45:00",
-   "EUR_CHF": "2026-12-16T13:45:00",
+   "EUR_CHF": "2026-12-16T14:00:00",
    "EUR_GBP": "2026-12-16T14:00:00",
-   "EUR_JPY": "2026-12-16T13:45:00",
+   "EUR_JPY": "2026-12-16T14:00:00",
    "EUR_NZD": "2026-12-16T14:00:00",
    "EUR_USD": "2026-12-16T13:45:00",
    "GBP_AUD": "2026-12-16T14:00:00",
@@ -7465,21 +7465,17 @@
    "GBP_JPY": "2026-12-16T13:45:00",
    "GBP_NZD": "2026-12-16T13:45:00",
    "GBP_USD": "2026-12-16T13:45:00",
-   "NZD_CAD": "2026-12-16T13:45:00",
+   "NZD_CAD": "2026-12-16T14:00:00",
    "NZD_CHF": "2026-12-16T14:00:00",
    "NZD_JPY": "2026-12-16T13:45:00",
-   "NZD_USD": "2026-12-16T13:45:00",
+   "NZD_USD": "2026-12-16T14:00:00",
    "USD_CAD": "2026-12-16T14:00:00",
    "USD_CHF": "2026-12-16T14:00:00",
-   "USD_JPY": "2026-12-16T13:30:00"
+   "USD_JPY": "2026-12-16T14:00:00"
   },
-  "taps": 1086
+  "taps": 1087
  },
  "equity": [
-  [
-   1796078717,
-   489.62
-  ],
   [
    1796079924,
    491.91
@@ -13475,6 +13471,10 @@
   [
    1797431714,
    517.36
+  ],
+  [
+   1797432618,
+   517.36
   ]
  ],
  "errors": [
@@ -13560,52 +13560,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "vote",
-   "lines": [
-    {
-     "say": "Numbers check out: 200 EMA is falling 1.8 ATR over 50 candles (needs 1).",
-     "vote": true,
-     "who": "The Quant"
-    },
-    {
-     "say": "Good window. Candle high tapped the 200 EMA at 174.297.",
-     "vote": true,
-     "who": "Time"
-    },
-    {
-     "say": "I don't buy it: No fresh supply zone at the EMA: just a line, no confluence.",
-     "vote": false,
-     "who": "Doubt"
-    },
-    {
-     "say": "Nothing pushing it. No two convincing candles in a row (got weak, strong, weak): possible fake-out.",
-     "vote": false,
-     "who": "Momentum"
-    },
-    {
-     "say": "Abstaining. didn't get this far.",
-     "vote": null,
-     "who": "Risk"
-    }
-   ],
-   "ok": false,
-   "t": 1797234332.7655566,
-   "text": null,
-   "title": "EUR/JPY SELL (200 EMA tap)",
-   "verdict": "SKIP 2\u20132: Doubt, Momentum said no.",
-   "who": null
-  },
-  {
-   "kind": "scan",
-   "lines": [],
-   "ok": null,
-   "t": 1797244841.5435274,
-   "text": null,
-   "title": "Watching 28 pairs for 200 EMA taps \u00b7 1044 sloped-EMA taps checked so far (1458 more on a flat EMA, skipped)",
-   "verdict": null,
-   "who": null
-  },
   {
    "kind": "vote",
    "lines": [
@@ -15477,25 +15431,56 @@
    "title": "Watching 28 pairs for 200 EMA taps \u00b7 1086 sloped-EMA taps checked so far (1581 more on a flat EMA, skipped)",
    "verdict": null,
    "who": null
+  },
+  {
+   "kind": "vote",
+   "lines": [
+    {
+     "say": "Clean read: 200 EMA is rising 1.3 ATR over 50 candles (needs 1).",
+     "vote": true,
+     "who": "The Quant"
+    },
+    {
+     "say": "Timing's right. Candle low tapped the 200 EMA at 0.93277.",
+     "vote": true,
+     "who": "Time"
+    },
+    {
+     "say": "Something's off. No fresh demand zone at the EMA: just a line, no confluence.",
+     "vote": false,
+     "who": "Doubt"
+    },
+    {
+     "say": "Stalling out: No two convincing candles in a row (got weak, weak, weak): possible fake-out.",
+     "vote": false,
+     "who": "Momentum"
+    },
+    {
+     "say": "Abstaining. didn't get this far.",
+     "vote": null,
+     "who": "Risk"
+    }
+   ],
+   "ok": false,
+   "t": 1797432680.44144,
+   "text": null,
+   "title": "EUR/CHF BUY (200 EMA tap)",
+   "verdict": "SKIP 2\u20132: Doubt, Momentum said no.",
+   "who": null
+  },
+  {
+   "kind": "scan",
+   "lines": [],
+   "ok": null,
+   "t": 1797432707.9421864,
+   "text": null,
+   "title": "Watching 28 pairs for 200 EMA taps \u00b7 1087 sloped-EMA taps checked so far (1581 more on a flat EMA, skipped)",
+   "verdict": null,
+   "who": null
   }
  ],
  "grading_v": 2,
  "hindsight": [
-  {
-   "kind": "paper",
-   "t": 1797392729.3024776,
-   "text": "Quiet-hours snap-back would SELL USD/CHF now: stretched above its band, RSI 80."
-  },
-  {
-   "kind": "paper",
-   "t": 1797392731.7566974,
-   "text": "Quiet-hours snap-back closed its paper SELL on USD/CAD: -1.00R (stop)."
-  },
-  {
-   "kind": "paper",
-   "t": 1797392731.7568452,
-   "text": "Quiet-hours snap-back would SELL USD/CAD now: stretched above its band, RSI 74."
-  },
   {
    "kind": "paper",
    "t": 1797392747.3542175,
@@ -15680,6 +15665,21 @@
    "kind": "paper",
    "t": 1797432388.8334959,
    "text": "New York opening range would SELL AUD/CAD now: broke below the New York opening range."
+  },
+  {
+   "kind": "paper",
+   "t": 1797432631.8116302,
+   "text": "New York opening range would SELL NZD/USD now: broke below the New York opening range."
+  },
+  {
+   "kind": "paper",
+   "t": 1797432639.6657813,
+   "text": "New York opening range would SELL EUR/JPY now: broke below the New York opening range."
+  },
+  {
+   "kind": "paper",
+   "t": 1797432706.8947706,
+   "text": "New York opening range would SELL NZD/CAD now: broke below the New York opening range."
   }
  ],
  "history": [
@@ -18118,84 +18118,84 @@
   "USD_JPY:M15": "2026-11-02T04:30:00"
  },
  "last_daily": "2026-12-15",
- "last_deploy": 1797432396.7132692,
- "last_full_run": 1797432319.503448,
- "last_run": 1797432319.503448,
+ "last_deploy": 1797432708.947413,
+ "last_full_run": 1797432617.632183,
+ "last_run": 1797432617.632183,
  "last_vote": {
   "approved": false,
   "ask": 0,
   "chart": {
    "closes": [
-    1.99567,
-    1.99586,
-    1.99614,
-    1.99526,
-    1.99588,
-    1.99634,
-    1.99596,
-    1.9959,
-    1.9968,
-    1.99695,
-    1.99906,
-    1.99803,
-    1.99644,
-    1.99566,
-    1.99698,
-    1.99708,
-    1.99732,
-    1.99706,
-    1.9971,
-    1.99749,
-    1.9966,
-    1.99622,
-    1.99628,
-    1.99608,
-    1.99522,
-    1.99498,
-    1.994,
-    1.99392,
-    1.99478,
-    1.99516,
-    1.99459,
-    1.99498,
-    1.99606,
-    1.99762,
-    1.99711,
-    1.9972,
-    1.9979,
-    1.9978,
-    1.9938,
-    1.99356,
-    1.99318,
-    1.99408,
-    1.99402,
-    1.9947,
-    1.99528,
-    1.99566,
-    1.99666,
-    1.99582,
-    1.99508,
-    1.995,
-    1.99466,
-    1.9946,
-    1.99425,
-    1.99396,
-    1.99424,
-    1.9942,
-    1.9943,
-    1.99171,
-    1.9916,
-    1.99137
+    0.93398,
+    0.93386,
+    0.93385,
+    0.93391,
+    0.93366,
+    0.93334,
+    0.93362,
+    0.93378,
+    0.93385,
+    0.93364,
+    0.93371,
+    0.93396,
+    0.9338,
+    0.93394,
+    0.93392,
+    0.93506,
+    0.93464,
+    0.93459,
+    0.93477,
+    0.93466,
+    0.93482,
+    0.93482,
+    0.93492,
+    0.9347,
+    0.93458,
+    0.93456,
+    0.93462,
+    0.93444,
+    0.9341,
+    0.9346,
+    0.93451,
+    0.93502,
+    0.93512,
+    0.93522,
+    0.93443,
+    0.93482,
+    0.93494,
+    0.93462,
+    0.93422,
+    0.93381,
+    0.93377,
+    0.93352,
+    0.9333,
+    0.93346,
+    0.93316,
+    0.9329,
+    0.93256,
+    0.93238,
+    0.93206,
+    0.93233,
+    0.93229,
+    0.93298,
+    0.93266,
+    0.93272,
+    0.93296,
+    0.93332,
+    0.93339,
+    0.93278,
+    0.93264,
+    0.93248
    ],
-   "entry": 1.99137,
+   "entry": 0.93248,
    "prec": 5,
-   "sl": 1.99137,
+   "sl": 0.93248,
    "tf": "M15",
-   "tp": 1.99137
+   "tp": 0.93248
   },
-  "detail": "200 EMA tap at 11:45 UTC",
+  "detail": "200 EMA tap at 14:00 UTC",
   "edge": 0,
-  "label": "GBP/AUD BUY (200 EMA tap)",
+  "label": "EUR/CHF BUY (200 EMA tap)",
   "side": "BUY",
   "url": "https://www.oanda.com/",
   "votes": {
@@ -18213,14 +18213,14 @@
    ],
    "The Quant": [
     true,
-    "200 EMA is rising 1.7 ATR over 50 candles (needs 1)"
+    "200 EMA is rising 1.3 ATR over 50 candles (needs 1)"
    ],
    "Time": [
     true,
-    "candle low tapped the 200 EMA at 1.99201"
+    "candle low tapped the 200 EMA at 0.93277"
    ]
   },
-  "when": 1797424218.992077
+  "when": 1797432617.632183
  },
  "last_weekly": "2026-12-11",
  "lb_done": {
@@ -22417,7 +22417,7 @@
    },
    "rsi": 26.1259753688055,
    "setup": null,
-   "spread_pips": 2.60000000000038,
+   "spread_pips": 2.300000000000635,
    "tradeable": true,
    "trend": -1
   },
@@ -22514,7 +22514,7 @@
    },
    "rsi": 29.294078495735846,
    "setup": null,
-   "spread_pips": 1.2000000000000899,
+   "spread_pips": 0.9999999999998899,
    "tradeable": true,
    "trend": -1
   },
@@ -22534,12 +22534,12 @@
     "session": true,
     "tf": "H1",
     "waiting": [
-     "spread is 36% of ATR"
+     "spread is 33% of ATR"
     ]
    },
    "rsi": 66.2337874198296,
    "setup": "pullback",
-   "spread_pips": 2.4000000000001798,
+   "spread_pips": 2.1999999999999797,
    "tradeable": true,
    "trend": 1
   },
@@ -22588,7 +22588,7 @@
    },
    "rsi": 34.3542946427482,
    "setup": null,
-   "spread_pips": 4.2999999999977945,
+   "spread_pips": 3.999999999999204,
    "tradeable": true,
    "trend": -1
   },
@@ -22613,7 +22613,7 @@
    },
    "rsi": 54.87278899219589,
    "setup": "pullback",
-   "spread_pips": 3.8000000000004697,
+   "spread_pips": 3.5999999999991594,
    "tradeable": true,
    "trend": 1
   },
@@ -22649,13 +22649,15 @@
    "h4_trend": 1,
    "prec": 5,
    "ready": {
-    "dir": -1,
+    "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 6,
+    "passed": 5,
     "session": true,
-    "tf": "M15",
-    "waiting": []
+    "tf": "H1",
+    "waiting": [
+     "a pullback to the trend line or a fresh crossover"
+    ]
    },
    "rsi": 49.98042299991787,
    "setup": null,
@@ -22710,7 +22712,7 @@
    },
    "rsi": 34.33834331546055,
    "setup": null,
-   "spread_pips": 2.3000000000024556,
+   "spread_pips": 2.5999999999982037,
    "tradeable": true,
    "trend": -1
   },
@@ -22787,7 +22789,7 @@
    },
    "rsi": 49.63433491858389,
    "setup": null,
-   "spread_pips": 5.800000000000249,
+   "spread_pips": 4.999999999999449,
    "tradeable": true,
    "trend": 1
   },
@@ -22932,12 +22934,12 @@
     "tf": "H1",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "spread is 47% of ATR"
+     "spread is 48% of ATR"
     ]
    },
    "rsi": 36.09460761776352,
    "setup": null,
-   "spread_pips": 3.9000000000000146,
+   "spread_pips": 3.9999999999995595,
    "tradeable": true,
    "trend": -1
   },
@@ -22958,12 +22960,12 @@
     "tf": "H1",
     "waiting": [
      "ADX 13 (needs 18)",
-     "spread is 60% of ATR"
+     "spread is 58% of ATR"
     ]
    },
    "rsi": 53.86995836303044,
    "setup": "pullback",
-   "spread_pips": 3.5000000000001696,
+   "spread_pips": 3.3999999999995145,
    "tradeable": true,
    "trend": 1
   },
@@ -23004,17 +23006,16 @@
     "dir": -1,
     "in_trade": false,
     "of": 6,
-    "passed": 4,
+    "passed": 5,
     "session": true,
-    "tf": "H1",
+    "tf": "M15",
     "waiting": [
-     "a pullback to the trend line or a fresh crossover",
-     "spread is 29% of ATR"
+     "spread is 54% of ATR"
     ]
    },
    "rsi": 35.80534856130693,
    "setup": null,
-   "spread_pips": 2.100000000000435,
+   "spread_pips": 2.1999999999999797,
    "tradeable": true,
    "trend": -1
   },
@@ -23060,7 +23061,7 @@
    },
    "rsi": 66.26823131274222,
    "setup": null,
-   "spread_pips": 1.7000000000000348,
+   "spread_pips": 1.7999999999995797,
    "tradeable": true,
    "trend": 1
   },
@@ -23083,7 +23084,7 @@
    },
    "rsi": 58.53409243297458,
    "setup": "pullback",
-   "spread_pips": 1.300000000000523,
+   "spread_pips": 1.4000000000010004,
    "tradeable": true,
    "trend": 1
   }
@@ -25843,7 +25844,7 @@
      "entry": 0.92419,
      "hs": 0.000130000000000019,
      "last_ts": 1797432300,
-     "now_r": 0.0,
+     "now_r": -0.59,
      "risk": 0.0005999999999999339,
      "stop": 0.9247899999999999,
      "t": "2026-12-16T14:30:00",
@@ -25875,7 +25876,7 @@
      "entry": 185.74,
      "hs": 0.021499999999988972,
      "last_ts": 1797432300,
-     "now_r": 0.0,
+     "now_r": -0.76,
      "risk": 0.16699999999997317,
      "stop": 185.90699999999998,
      "t": "2026-12-16T14:30:00",
@@ -25899,6 +25900,22 @@
      "trail": false,
      "ts": 1797430500,
      "until": 1797452100,
+     "why": "broke below the New York opening range"
+    },
+    "EUR_JPY": {
+     "cost_r": 0.10156249999994102,
+     "dir": -1,
+     "entry": 173.263,
+     "hs": 0.012999999999991019,
+     "last_ts": 1797432300,
+     "now_r": 0.0,
+     "risk": 0.2559999999999718,
+     "stop": 173.51899999999998,
+     "t": "2026-12-16T14:30:00",
+     "tp": 172.87900000000005,
+     "trail": false,
+     "ts": 1797432300,
+     "until": 1797453900,
      "why": "broke below the New York opening range"
     },
     "GBP_NZD": {
@@ -25933,6 +25950,22 @@
      "until": 1797453000,
      "why": "broke above the New York opening range"
     },
+    "NZD_CAD": {
+     "cost_r": 0.5714285714284808,
+     "dir": -1,
+     "entry": 0.7707,
+     "hs": 0.00019999999999997797,
+     "last_ts": 1797432300,
+     "now_r": 0.0,
+     "risk": 0.0007000000000000339,
+     "stop": 0.7714000000000001,
+     "t": "2026-12-16T14:30:00",
+     "tp": 0.76965,
+     "trail": false,
+     "ts": 1797432300,
+     "until": 1797453900,
+     "why": "broke below the New York opening range"
+    },
     "NZD_JPY": {
      "cost_r": 0.499999999999889,
      "dir": -1,
@@ -25949,13 +25982,29 @@
      "until": 1797453000,
      "why": "broke below the New York opening range"
     },
+    "NZD_USD": {
+     "cost_r": 0.5641025641025568,
+     "dir": -1,
+     "entry": 0.53349,
+     "hs": 0.00010999999999999899,
+     "last_ts": 1797432300,
+     "now_r": 0.0,
+     "risk": 0.00039000000000000146,
+     "stop": 0.53388,
+     "t": "2026-12-16T14:30:00",
+     "tp": 0.532905,
+     "trail": false,
+     "ts": 1797432300,
+     "until": 1797453900,
+     "why": "broke below the New York opening range"
+    },
     "USD_JPY": {
      "cost_r": 0.10317460317466404,
      "dir": -1,
      "entry": 161.953,
      "hs": 0.006500000000002615,
-     "last_ts": 1797431400,
-     "now_r": 0.0,
+     "last_ts": 1797432300,
+     "now_r": 0.75,
      "risk": 0.12599999999997635,
      "stop": 162.07899999999998,
      "t": "2026-12-16T14:15:00",
@@ -27593,9 +27642,9 @@
   "CHF_JPY": "2026-12-16T14:30:00",
   "EUR_AUD": "2026-12-16T14:30:00",
   "EUR_CAD": "2026-12-16T14:15:00",
-  "EUR_CHF": "2026-12-16T14:15:00",
+  "EUR_CHF": "2026-12-16T14:30:00",
   "EUR_GBP": "2026-12-16T14:30:00",
-  "EUR_JPY": "2026-12-16T14:15:00",
+  "EUR_JPY": "2026-12-16T14:30:00",
   "EUR_NZD": "2026-12-16T14:30:00",
   "EUR_USD": "2026-12-16T14:15:00",
   "GBP_AUD": "2026-12-16T14:30:00",
@@ -27604,13 +27653,13 @@
   "GBP_JPY": "2026-12-16T14:15:00",
   "GBP_NZD": "2026-12-16T14:15:00",
   "GBP_USD": "2026-12-16T14:15:00",
-  "NZD_CAD": "2026-12-16T14:15:00",
+  "NZD_CAD": "2026-12-16T14:30:00",
   "NZD_CHF": "2026-12-16T14:30:00",
   "NZD_JPY": "2026-12-16T14:15:00",
-  "NZD_USD": "2026-12-16T14:15:00",
+  "NZD_USD": "2026-12-16T14:30:00",
   "USD_CAD": "2026-12-16T14:30:00",
   "USD_CHF": "2026-12-16T14:30:00",
-  "USD_JPY": "2026-12-16T14:15:00"
+  "USD_JPY": "2026-12-16T14:30:00"
  },
  "parties": [
   {
