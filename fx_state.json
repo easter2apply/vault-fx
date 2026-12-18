@@ -6,7 +6,7 @@
   "nav": 501.18,
   "oanda_nav": 99981.0671,
   "unrealized": 0,
-  "updated": 1797595226.620395
+  "updated": 1797595518.177363
  },
  "bot_username": "EVaultFX_bot",
  "chat_id": "7590441188",
@@ -7474,7 +7474,7 @@
    "EUR_GBP": 1997328,
    "EUR_JPY": 1997328,
    "EUR_NZD": 1997328,
-   "EUR_USD": 1997327,
+   "EUR_USD": 1997328,
    "GBP_AUD": 1997328,
    "GBP_CAD": 1997328,
    "GBP_CHF": 1997328,
@@ -7486,7 +7486,7 @@
    "NZD_JPY": 1997328,
    "NZD_USD": 1997328,
    "USD_CAD": 1997328,
-   "USD_CHF": 1997327,
+   "USD_CHF": 1997328,
    "USD_JPY": 1997328
   },
   "entries": [
@@ -7518,7 +7518,7 @@
    "EUR_GBP": "2026-12-18T11:15:00",
    "EUR_JPY": "2026-12-18T11:15:00",
    "EUR_NZD": "2026-12-18T11:15:00",
-   "EUR_USD": "2026-12-18T11:00:00",
+   "EUR_USD": "2026-12-18T11:15:00",
    "GBP_AUD": "2026-12-18T11:15:00",
    "GBP_CAD": "2026-12-18T11:15:00",
    "GBP_CHF": "2026-12-18T11:15:00",
@@ -7530,16 +7530,12 @@
    "NZD_JPY": "2026-12-18T11:15:00",
    "NZD_USD": "2026-12-18T11:15:00",
    "USD_CAD": "2026-12-18T11:15:00",
-   "USD_CHF": "2026-12-18T11:00:00",
+   "USD_CHF": "2026-12-18T11:15:00",
    "USD_JPY": "2026-12-18T11:15:00"
   },
   "taps": 1170
  },
  "equity": [
-  [
-   1796242218,
-   517.36
-  ],
   [
    1796243118,
    517.36
@@ -13535,6 +13531,10 @@
   [
    1797594618,
    501.18
+  ],
+  [
+   1797595518,
+   501.18
   ]
  ],
  "errors": [
@@ -15532,7 +15532,7 @@
    "kind": "scan",
    "lines": [],
    "ok": null,
-   "t": 1797595294.519116,
+   "t": 1797595546.7036462,
    "text": null,
    "title": "Watching 28 pairs for 200 EMA taps \u00b7 1170 sloped-EMA taps checked so far (1652 more on a flat EMA, skipped)",
    "verdict": null,
@@ -18178,9 +18178,9 @@
   "USD_JPY:M15": "2026-11-02T04:30:00"
  },
  "last_daily": "2026-12-17",
- "last_deploy": 1797594636.660281,
- "last_full_run": 1797595226.620395,
- "last_run": 1797595226.620395,
+ "last_deploy": 1797595546.7901807,
+ "last_full_run": 1797595518.177363,
+ "last_run": 1797595518.177363,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -22476,15 +22476,15 @@
     "of": 6,
     "passed": 4,
     "session": true,
-    "tf": "M15",
+    "tf": "H1",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "spread is 53% of ATR"
+     "RSI 78 (stretched)"
     ]
    },
    "rsi": 77.79321828396897,
    "setup": null,
-   "spread_pips": 2.4000000000001798,
+   "spread_pips": 2.2999999999995246,
    "tradeable": true,
    "trend": 1
   },
@@ -22509,7 +22509,7 @@
    },
    "rsi": 67.01247724157145,
    "setup": null,
-   "spread_pips": 1.4999999999998348,
+   "spread_pips": 1.500000000000945,
    "tradeable": true,
    "trend": 1
   },
@@ -22534,7 +22534,7 @@
    },
    "rsi": 64.29543483789723,
    "setup": null,
-   "spread_pips": 2.2999999999996135,
+   "spread_pips": 2.000000000001023,
    "tradeable": true,
    "trend": 1
   },
@@ -22550,17 +22550,16 @@
     "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 4,
+    "passed": 5,
     "session": true,
     "tf": "H1",
     "waiting": [
-     "spread is 27% of ATR",
      "MACD against us (up)"
     ]
    },
    "rsi": 58.14969340336132,
    "setup": "pullback",
-   "spread_pips": 3.4000000000000696,
+   "spread_pips": 3.1000000000003247,
    "tradeable": true,
    "trend": 1
   },
@@ -22583,7 +22582,7 @@
    },
    "rsi": 66.0630184963697,
    "setup": null,
-   "spread_pips": 0.9999999999998899,
+   "spread_pips": 1.0999999999994348,
    "tradeable": true,
    "trend": 1
   },
@@ -22603,13 +22602,13 @@
     "session": true,
     "tf": "H1",
     "waiting": [
-     "spread is 29% of ATR",
+     "spread is 32% of ATR",
      "MACD against us (down)"
     ]
    },
    "rsi": 45.590856748297846,
    "setup": "pullback",
-   "spread_pips": 1.80000000000069,
+   "spread_pips": 1.9999999999997797,
    "tradeable": true,
    "trend": -1
   },
@@ -22634,7 +22633,7 @@
    },
    "rsi": 49.38999579528059,
    "setup": null,
-   "spread_pips": 3.1999999999996476,
+   "spread_pips": 3.100000000000591,
    "tradeable": true,
    "trend": -1
   },
@@ -22657,7 +22656,7 @@
    },
    "rsi": 52.77665155022775,
    "setup": null,
-   "spread_pips": 3.2000000000010687,
+   "spread_pips": 3.0000000000001137,
    "tradeable": true,
    "trend": -1
   },
@@ -22682,7 +22681,7 @@
    },
    "rsi": 28.179646659554834,
    "setup": null,
-   "spread_pips": 2.9999999999996696,
+   "spread_pips": 3.1999999999987594,
    "tradeable": true,
    "trend": -1
   },
@@ -22698,16 +22697,17 @@
     "dir": -1,
     "in_trade": false,
     "of": 6,
-    "passed": 5,
+    "passed": 4,
     "session": true,
     "tf": "H1",
     "waiting": [
-     "ADX 13 (needs 18)"
+     "ADX 13 (needs 18)",
+     "spread is 28% of ATR"
     ]
    },
    "rsi": 48.92985999288195,
    "setup": "pullback",
-   "spread_pips": 2.9999999999996696,
+   "spread_pips": 3.5000000000007248,
    "tradeable": true,
    "trend": -1
   },
@@ -22732,7 +22732,7 @@
    },
    "rsi": 43.88120702456472,
    "setup": "pullback",
-   "spread_pips": 1.9999999999997797,
+   "spread_pips": 2.00000000000089,
    "tradeable": true,
    "trend": -1
   },
@@ -22757,7 +22757,7 @@
    },
    "rsi": 38.932689081625405,
    "setup": null,
-   "spread_pips": 0.9999999999998899,
+   "spread_pips": 1.2000000000000899,
    "tradeable": true,
    "trend": 1
   },
@@ -22782,7 +22782,7 @@
    },
    "rsi": 48.96174883442861,
    "setup": "pullback",
-   "spread_pips": 2.199999999999136,
+   "spread_pips": 2.2999999999996135,
    "tradeable": true,
    "trend": -1
   },
@@ -22803,21 +22803,21 @@
     "tf": "M15",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "spread is 63% of ATR"
+     "spread is 60% of ATR"
     ]
    },
    "rsi": 32.037063959708476,
    "setup": null,
-   "spread_pips": 6.399999999997519,
+   "spread_pips": 6.099999999997774,
    "tradeable": true,
    "trend": -1
   },
   "EUR_USD": {
-   "adx": 30.90255783325256,
-   "atr_pips": 11.30904462405598,
-   "bar": "2026-12-18T10:00:00",
-   "chg": 0.13455051717853975,
-   "close": 1.07167,
+   "adx": 29.11876929349646,
+   "atr_pips": 11.115541436865895,
+   "bar": "2026-12-18T11:00:00",
+   "chg": 0.09717628151222664,
+   "close": 1.07126,
    "h4_trend": -1,
    "prec": 5,
    "ready": {
@@ -22831,7 +22831,7 @@
      "a pullback to the trend line or a fresh crossover"
     ]
    },
-   "rsi": 48.3826039784567,
+   "rsi": 45.82623525954477,
    "setup": null,
    "spread_pips": 1.40000000000029,
    "tradeable": true,
@@ -22856,7 +22856,7 @@
    },
    "rsi": 36.07573140986723,
    "setup": null,
-   "spread_pips": 4.199999999998649,
+   "spread_pips": 4.8000000000003595,
    "tradeable": true,
    "trend": -1
   },
@@ -22869,20 +22869,19 @@
    "h4_trend": -1,
    "prec": 5,
    "ready": {
-    "dir": -1,
+    "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 4,
+    "passed": 5,
     "session": true,
-    "tf": "H1",
+    "tf": "M15",
     "waiting": [
-     "a pullback to the trend line or a fresh crossover",
-     "MACD against us (down)"
+     "a pullback to the trend line or a fresh crossover"
     ]
    },
    "rsi": 58.8947931174432,
    "setup": null,
-   "spread_pips": 4.599999999999049,
+   "spread_pips": 4.20000000000087,
    "tradeable": true,
    "trend": -1
   },
@@ -22903,12 +22902,12 @@
     "tf": "H1",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "spread is 25% of ATR"
+     "spread is 26% of ATR"
     ]
    },
    "rsi": 52.46537850519554,
    "setup": null,
-   "spread_pips": 3.4000000000000696,
+   "spread_pips": 3.5000000000007248,
    "tradeable": true,
    "trend": -1
   },
@@ -22933,7 +22932,7 @@
    },
    "rsi": 53.97618748171399,
    "setup": null,
-   "spread_pips": 3.299999999998704,
+   "spread_pips": 2.899999999999636,
    "tradeable": true,
    "trend": -1
   },
@@ -22954,12 +22953,12 @@
     "tf": "M15",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "spread is 79% of ATR"
+     "spread is 76% of ATR"
     ]
    },
    "rsi": 40.602443685976674,
    "setup": null,
-   "spread_pips": 9.799999999997588,
+   "spread_pips": 9.399999999999409,
    "tradeable": true,
    "trend": -1
   },
@@ -22984,7 +22983,7 @@
    },
    "rsi": 53.066967025339395,
    "setup": null,
-   "spread_pips": 1.500000000000945,
+   "spread_pips": 1.7000000000000348,
    "tradeable": true,
    "trend": -1
   },
@@ -23005,12 +23004,12 @@
     "tf": "H1",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "spread is 50% of ATR"
+     "spread is 47% of ATR"
     ]
    },
    "rsi": 65.86801769767771,
    "setup": null,
-   "spread_pips": 4.099999999999104,
+   "spread_pips": 3.9000000000000146,
    "tradeable": true,
    "trend": 1
   },
@@ -23036,7 +23035,7 @@
    },
    "rsi": 60.10003175447865,
    "setup": "crossover",
-   "spread_pips": 3.2000000000004247,
+   "spread_pips": 3.1999999999998696,
    "tradeable": true,
    "trend": 1
   },
@@ -23052,17 +23051,16 @@
     "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 4,
+    "passed": 5,
     "session": true,
     "tf": "H1",
     "waiting": [
-     "ADX 17 (needs 18)",
-     "spread is 26% of ATR"
+     "ADX 17 (needs 18)"
     ]
    },
    "rsi": 59.48823410809505,
    "setup": "crossover",
-   "spread_pips": 3.3999999999991815,
+   "spread_pips": 3.1999999999996476,
    "tradeable": true,
    "trend": 1
   },
@@ -23083,12 +23081,12 @@
     "tf": "M15",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "spread is 59% of ATR"
+     "spread is 54% of ATR"
     ]
    },
    "rsi": 58.45770167981217,
    "setup": null,
-   "spread_pips": 2.2999999999995246,
+   "spread_pips": 2.100000000000435,
    "tradeable": true,
    "trend": 1
   },
@@ -23113,7 +23111,7 @@
    },
    "rsi": 54.824413353780386,
    "setup": null,
-   "spread_pips": 1.5999999999993797,
+   "spread_pips": 1.6000000000016001,
    "tradeable": true,
    "trend": -1
   },
@@ -23139,7 +23137,7 @@
    },
    "rsi": 49.30856885023913,
    "setup": null,
-   "spread_pips": 1.40000000000029,
+   "spread_pips": 1.5999999999993797,
    "tradeable": true,
    "trend": -1
   },
@@ -23164,7 +23162,7 @@
    },
    "rsi": 52.19797134155659,
    "setup": null,
-   "spread_pips": 1.300000000000523,
+   "spread_pips": 1.3999999999981583,
    "tradeable": true,
    "trend": -1
   }
@@ -27541,7 +27539,7 @@
   "EUR_GBP": "2026-12-18T11:45:00",
   "EUR_JPY": "2026-12-18T11:45:00",
   "EUR_NZD": "2026-12-18T11:45:00",
-  "EUR_USD": "2026-12-18T11:30:00",
+  "EUR_USD": "2026-12-18T11:45:00",
   "GBP_AUD": "2026-12-18T11:45:00",
   "GBP_CAD": "2026-12-18T11:45:00",
   "GBP_CHF": "2026-12-18T11:45:00",
@@ -27701,8 +27699,8 @@
  "tg_offset": 79693444,
  "ticker": [
   {
-   "c": 0.13,
-   "p": "1.07167",
+   "c": 0.1,
+   "p": "1.07126",
    "s": "EUR/USD"
   },
   {
